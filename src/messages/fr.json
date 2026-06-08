@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "tiles": "Carrelage",
+    "bathroom": "Salle de bain",
+    "services": "Services",
+    "projects": "Réalisations",
+    "showroom": "Showroom",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "L'art du bain & carrelage",
+    "subtitle": "Votre showroom spécialisé — plus de 500m² d'inspiration",
+    "cta_products": "Découvrir nos produits",
+    "cta_showroom": "Visiter notre showroom"
+  },
+  "services": {
+    "title": "Nos Services",
+    "bathroom_full": "Salle de bain complète",
+    "bathroom_desc": "Conception sur mesure de votre espace bain, de A à Z",
+    "tiles": "Carrelage & revêtements",
+    "tiles_desc": "Sol, mur, intérieur et extérieur — plus de 500 références",
+    "installation": "Pose & installation",
+    "installation_desc": "Notre équipe professionnelle installe et finit votre projet",
+    "design": "Conseil & design",
+    "design_desc": "Accompagnement personnalisé à chaque étape de votre projet"
+  },
+  "why": {
+    "title": "Pourquoi choisir Balnea ?",
+    "expertise": "Expertise locale",
+    "expertise_desc": "Plus de 15 ans d'expérience dans la région",
+    "showroom": "Grand showroom",
+    "showroom_desc": "Plus de 500m² d'exposition et de matériaux",
+    "parking": "Parking gratuit",
+    "parking_desc": "Large parking privé à disposition — accès facile et PMR",
+    "delivery": "Livraison rapide",
+    "delivery_desc": "Délais courts et fiables sur tous nos produits",
+    "aftersale": "Service après-vente",
+    "aftersale_desc": "Suivi complet et garantie sur tous nos produits",
+    "brands": "Marques premium",
+    "brands_desc": "Sélection des meilleures marques européennes"
+  },
+  "categories": {
+    "tiles_title": "Carrelage & Revêtements",
+    "tiles_desc": "Plus de 500 références disponibles en showroom. Sol, mur, intérieur, extérieur — en grands formats, en pierre naturelle ou en tendance béton.",
+    "tiles_sub1": "Sol & mur",
+    "tiles_sub2": "Grands formats",
+    "tiles_sub3": "Pierre naturelle",
+    "tiles_sub4": "Extérieur",
+    "tiles_cta": "Explorer le carrelage",
+    "bathroom_title": "Salle de Bain",
+    "bathroom_desc": "Des meubles vasque, robinets, baignoires et douches haut de gamme pour créer la salle de bain de vos rêves.",
+    "bathroom_sub1": "Meubles vasque",
+    "bathroom_sub2": "Douches",
+    "bathroom_sub3": "Baignoires",
+    "bathroom_sub4": "Robinetterie",
+    "bathroom_cta": "Explorer la salle de bain"
+  },
+  "inspiration": {
+    "title": "Inspirations",
+    "see_all": "Voir toutes les réalisations"
+  },
+  "cta": {
+    "title": "Venez découvrir notre showroom",
+    "subtitle": "Plus de 500m² d'inspiration, parking gratuit, équipe à votre écoute.",
+    "appointment": "Prendre rendez-vous",
+    "contact": "Nous contacter"
+  },
+  "footer": {
+    "about": "Votre spécialiste en carrelage et salle de bain, avec un grand showroom et parking gratuit.",
+    "spaces": "Nos espaces",
+    "our_services": "Nos services",
+    "practical": "Informations pratiques",
+    "parking_highlight": "Parking gratuit sur place",
+    "pmr": "Accès PMR disponible",
+    "hours_title": "Horaires",
+    "hours_week": "Lun–Sam : 9h–18h",
+    "hours_sunday": "Dim : 10h–17h",
+    "service_full": "Salle de bain complète",
+    "service_tiles": "Carrelage & pose",
+    "service_design": "Conseil & design",
+    "service_after": "Service après-vente",
+    "service_delivery": "Livraison à domicile",
+    "privacy": "Politique de confidentialité",
+    "legal": "Mentions légales",
+    "copyright": "© 2025 Balnea — L'art du bain & carrelage"
+  },
+  "showroom": {
+    "title": "Notre Showroom",
+    "subtitle": "Venez nous rendre visite — 500m² d'exposition vous attendent",
+    "parking_title": "Parking gratuit",
+    "parking_desc": "Grand parking privatif gratuit directement devant le showroom. Accès PMR disponible. Pas de stress pour vous garer — venez sereinement découvrir nos collections.",
+    "hours_title": "Nos horaires",
+    "appointment_title": "Prendre rendez-vous",
+    "appointment_desc": "Pour un accompagnement personnalisé, réservez une consultation avec l'un de nos experts."
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Nom complet",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "subject": "Sujet",
+    "subject_tiles": "Carrelage",
+    "subject_bathroom": "Salle de bain",
+    "subject_appointment": "Prendre rendez-vous",
+    "subject_other": "Autre",
+    "message": "Votre message",
+    "send": "Envoyer le message",
+    "success": "Message envoyé avec succès !"
+  }
+}

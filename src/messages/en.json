@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "tiles": "Tiles",
+    "bathroom": "Bathroom",
+    "services": "Services",
+    "projects": "Projects",
+    "showroom": "Showroom",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "The art of bath & tile",
+    "subtitle": "Your specialist showroom — over 500m² of inspiration",
+    "cta_products": "Discover our products",
+    "cta_showroom": "Visit our showroom"
+  },
+  "services": {
+    "title": "Our Services",
+    "bathroom_full": "Complete bathroom",
+    "bathroom_desc": "Custom design of your bathroom space, from A to Z",
+    "tiles": "Tiles & coverings",
+    "tiles_desc": "Floor, wall, interior and exterior — over 500 references",
+    "installation": "Installation & fitting",
+    "installation_desc": "Our professional team installs and finishes your project",
+    "design": "Advice & design",
+    "design_desc": "Personalised support at every step of your project"
+  },
+  "why": {
+    "title": "Why choose Balnea?",
+    "expertise": "Local expertise",
+    "expertise_desc": "Over 15 years of experience in the region",
+    "showroom": "Large showroom",
+    "showroom_desc": "Over 500m² of display and materials",
+    "parking": "Free parking",
+    "parking_desc": "Large private car park available — easy access and disabled-friendly",
+    "delivery": "Fast delivery",
+    "delivery_desc": "Short and reliable delivery times on all our products",
+    "aftersale": "After-sales service",
+    "aftersale_desc": "Full follow-up and warranty on all our products",
+    "brands": "Premium brands",
+    "brands_desc": "Selection of the best European brands"
+  },
+  "categories": {
+    "tiles_title": "Tiles & Coverings",
+    "tiles_desc": "Over 500 references available in the showroom. Floor, wall, interior, exterior — large formats, natural stone or concrete look.",
+    "tiles_sub1": "Floor & wall",
+    "tiles_sub2": "Large formats",
+    "tiles_sub3": "Natural stone",
+    "tiles_sub4": "Outdoor",
+    "tiles_cta": "Explore tiles",
+    "bathroom_title": "Bathroom",
+    "bathroom_desc": "Premium vanity units, taps, baths and showers to create the bathroom of your dreams.",
+    "bathroom_sub1": "Vanity units",
+    "bathroom_sub2": "Showers",
+    "bathroom_sub3": "Baths",
+    "bathroom_sub4": "Taps",
+    "bathroom_cta": "Explore bathrooms"
+  },
+  "inspiration": {
+    "title": "Inspiration",
+    "see_all": "See all projects"
+  },
+  "cta": {
+    "title": "Come and discover our showroom",
+    "subtitle": "Over 500m² of inspiration, free parking, team at your service.",
+    "appointment": "Book an appointment",
+    "contact": "Contact us"
+  },
+  "footer": {
+    "about": "Your specialist in tiles and bathrooms, with a large showroom and free parking.",
+    "spaces": "Our spaces",
+    "our_services": "Our services",
+    "practical": "Practical information",
+    "parking_highlight": "Free parking on site",
+    "pmr": "Disabled access available",
+    "hours_title": "Opening hours",
+    "hours_week": "Mon–Sat: 9am–6pm",
+    "hours_sunday": "Sun: 10am–5pm",
+    "service_full": "Complete bathroom",
+    "service_tiles": "Tiles & fitting",
+    "service_design": "Advice & design",
+    "service_after": "After-sales service",
+    "service_delivery": "Home delivery",
+    "privacy": "Privacy policy",
+    "legal": "Legal notices",
+    "copyright": "© 2025 Balnea — The art of bath & tile"
+  },
+  "showroom": {
+    "title": "Our Showroom",
+    "subtitle": "Come and visit us — 500m² of display awaits you",
+    "parking_title": "Free parking",
+    "parking_desc": "Large free private car park directly in front of the showroom. Disabled access available. No parking hassle — come and discover our collections in peace.",
+    "hours_title": "Our opening hours",
+    "appointment_title": "Book an appointment",
+    "appointment_desc": "For personalised support, book a consultation with one of our experts."
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Full name",
+    "email": "Email address",
+    "phone": "Phone",
+    "subject": "Subject",
+    "subject_tiles": "Tiles",
+    "subject_bathroom": "Bathroom",
+    "subject_appointment": "Book an appointment",
+    "subject_other": "Other",
+    "message": "Your message",
+    "send": "Send message",
+    "success": "Message sent successfully!"
+  }
+}

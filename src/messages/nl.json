@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "tiles": "Tegels",
+    "bathroom": "Badkamer",
+    "services": "Diensten",
+    "projects": "Realisaties",
+    "showroom": "Showroom",
+    "contact": "Contact"
+  },
+  "hero": {
+    "tagline": "De kunst van bad & tegel",
+    "subtitle": "Uw gespecialiseerde showroom — meer dan 500m² inspiratie",
+    "cta_products": "Onze producten ontdekken",
+    "cta_showroom": "Bezoek onze showroom"
+  },
+  "services": {
+    "title": "Onze Diensten",
+    "bathroom_full": "Complete badkamer",
+    "bathroom_desc": "Maatwerk ontwerp van uw badruimte, van A tot Z",
+    "tiles": "Tegels & bekleding",
+    "tiles_desc": "Vloer, wand, binnen en buiten — meer dan 500 referenties",
+    "installation": "Plaatsing & installatie",
+    "installation_desc": "Ons professioneel team plaatst en verwerkt uw project",
+    "design": "Advies & design",
+    "design_desc": "Persoonlijke begeleiding bij elke stap van uw project"
+  },
+  "why": {
+    "title": "Waarom Balnea kiezen?",
+    "expertise": "Lokale expertise",
+    "expertise_desc": "Meer dan 15 jaar ervaring in de regio",
+    "showroom": "Grote showroom",
+    "showroom_desc": "Meer dan 500m² tentoonstelling en materialen",
+    "parking": "Gratis parking",
+    "parking_desc": "Ruime privé parking ter beschikking — gemakkelijke toegang en PBM",
+    "delivery": "Snelle levering",
+    "delivery_desc": "Korte en betrouwbare levertijden op al onze producten",
+    "aftersale": "Klantendienst",
+    "aftersale_desc": "Volledige opvolging en garantie op al onze producten",
+    "brands": "Premium merken",
+    "brands_desc": "Selectie van de beste Europese merken"
+  },
+  "categories": {
+    "tiles_title": "Tegels & Bekleding",
+    "tiles_desc": "Meer dan 500 referenties beschikbaar in de showroom. Vloer, wand, binnen, buiten — in grote formaten, natuursteen of betonlook.",
+    "tiles_sub1": "Vloer & wand",
+    "tiles_sub2": "Grote formaten",
+    "tiles_sub3": "Natuursteen",
+    "tiles_sub4": "Buiten",
+    "tiles_cta": "Tegels verkennen",
+    "bathroom_title": "Badkamer",
+    "bathroom_desc": "Hoogwaardige meubels, kranen, badkuipen en douches om de badkamer van uw dromen te creëren.",
+    "bathroom_sub1": "Wastafelmeubels",
+    "bathroom_sub2": "Douches",
+    "bathroom_sub3": "Badkuipen",
+    "bathroom_sub4": "Kranen",
+    "bathroom_cta": "Badkamer verkennen"
+  },
+  "inspiration": {
+    "title": "Inspiratie",
+    "see_all": "Alle realisaties bekijken"
+  },
+  "cta": {
+    "title": "Kom onze showroom ontdekken",
+    "subtitle": "Meer dan 500m² inspiratie, gratis parking, team tot uw beschikking.",
+    "appointment": "Afspraak maken",
+    "contact": "Contacteer ons"
+  },
+  "footer": {
+    "about": "Uw specialist in tegels en badkamers, met een grote showroom en gratis parking.",
+    "spaces": "Onze ruimtes",
+    "our_services": "Onze diensten",
+    "practical": "Praktische informatie",
+    "parking_highlight": "Gratis parking ter plaatse",
+    "pmr": "PBM-toegang beschikbaar",
+    "hours_title": "Openingsuren",
+    "hours_week": "Ma–Za: 9u–18u",
+    "hours_sunday": "Zo: 10u–17u",
+    "service_full": "Complete badkamer",
+    "service_tiles": "Tegels & plaatsing",
+    "service_design": "Advies & design",
+    "service_after": "Klantendienst",
+    "service_delivery": "Thuislevering",
+    "privacy": "Privacybeleid",
+    "legal": "Juridische vermeldingen",
+    "copyright": "© 2025 Balnea — De kunst van bad & tegel"
+  },
+  "showroom": {
+    "title": "Onze Showroom",
+    "subtitle": "Kom ons bezoeken — 500m² tentoonstelling wacht op u",
+    "parking_title": "Gratis parking",
+    "parking_desc": "Grote gratis privé parking direct voor de showroom. PBM-toegang beschikbaar. Geen parkeerstrijd — kom rustig onze collecties ontdekken.",
+    "hours_title": "Onze openingsuren",
+    "appointment_title": "Afspraak maken",
+    "appointment_desc": "Voor persoonlijke begeleiding, reserveer een consultatie met een van onze experts."
+  },
+  "contact": {
+    "title": "Contacteer ons",
+    "name": "Volledige naam",
+    "email": "E-mailadres",
+    "phone": "Telefoon",
+    "subject": "Onderwerp",
+    "subject_tiles": "Tegels",
+    "subject_bathroom": "Badkamer",
+    "subject_appointment": "Afspraak maken",
+    "subject_other": "Ander",
+    "message": "Uw bericht",
+    "send": "Bericht versturen",
+    "success": "Bericht succesvol verzonden!"
+  }
+}
