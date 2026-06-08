@@ -22,7 +22,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0 }}>
-          <Image src="/logobalnea.png" alt="Balnea" width={240} height={72} className="mx-auto object-contain h-16 w-auto mb-8" />
+          <Image src="/logotrans.png" alt="Balnea" width={240} height={72} className="mx-auto object-contain h-16 w-auto mb-8" />
         </motion.div>
 
         <motion.h1
