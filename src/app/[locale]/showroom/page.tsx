@@ -3,7 +3,14 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 import { MapPin, Clock } from 'lucide-react';
 
-const gallery = ['showroom-a', 'showroom-b', 'showroom-c', 'showroom-d', 'showroom-e', 'showroom-f'];
+const gallery = [
+  'https://loremflickr.com/800/500/interior,showroom,design/all?lock=90',
+  'https://loremflickr.com/800/500/tile,display,showroom/all?lock=91',
+  'https://loremflickr.com/800/500/bathroom,display,luxury/all?lock=92',
+  'https://loremflickr.com/800/500/interior,modern,shop/all?lock=93',
+  'https://loremflickr.com/800/500/ceramic,tile,display/all?lock=94',
+  'https://loremflickr.com/800/500/bathroom,furniture,showroom/all?lock=95',
+];
 
 export default async function ShowroomPage({
   params,
@@ -19,7 +26,7 @@ export default async function ShowroomPage({
       {/* Hero */}
       <div className="relative h-[50vh] flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://picsum.photos/seed/showroomhero/1920/600"
+          src="https://loremflickr.com/1920/600/interior,showroom,design/all?lock=89"
           alt="Showroom"
           fill
           className="object-cover opacity-50"
@@ -110,7 +117,7 @@ export default async function ShowroomPage({
             {gallery.map((seed) => (
               <div key={seed} className="relative aspect-video rounded-sm overflow-hidden">
                 <Image
-                  src={`https://picsum.photos/seed/${seed}/800/500`}
+                  src={seed}
                   alt="Showroom"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"

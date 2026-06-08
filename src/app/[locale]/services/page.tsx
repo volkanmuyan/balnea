@@ -8,28 +8,28 @@ const serviceDetails = [
     icon: Bath,
     key: 'bathroom_full',
     desc: 'bathroom_desc',
-    image: 'service-bathroom',
+    image: 'https://loremflickr.com/800/500/bathroom,renovation,design/all?lock=100',
     points: ['Conception 3D gratuite', 'Devis détaillé', 'Coordination des travaux', 'Garantie 5 ans'],
   },
   {
     icon: Grid2X2,
     key: 'tiles',
     desc: 'tiles_desc',
-    image: 'service-tiles',
+    image: 'https://loremflickr.com/800/500/tile,floor,installation/all?lock=101',
     points: ['+500 références en stock', 'Pose par artisans certifiés', 'Joints & finitions inclus', 'Livraison possible'],
   },
   {
     icon: Wrench,
     key: 'installation',
     desc: 'installation_desc',
-    image: 'service-install',
+    image: 'https://loremflickr.com/800/500/construction,worker,interior/all?lock=102',
     points: ['Équipe certifiée RGE', 'Respect des délais', 'Nettoyage fin de chantier', 'SAV inclus 2 ans'],
   },
   {
     icon: Palette,
     key: 'design',
     desc: 'design_desc',
-    image: 'service-design',
+    image: 'https://loremflickr.com/800/500/interior,design,architect/all?lock=103',
     points: ['Consultation gratuite', 'Moodboard personnalisé', 'Sélection matériaux', 'Suivi de projet'],
   },
 ];
@@ -46,7 +46,7 @@ export default async function ServicesPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://picsum.photos/seed/serviceshero/1920/400"
+          src="https://loremflickr.com/1920/400/interior,luxury,design/all?lock=99"
           alt="Services"
           fill
           className="object-cover opacity-40"
@@ -67,7 +67,7 @@ export default async function ServicesPage({
             >
               <div className="md:w-1/2 relative aspect-video rounded-sm overflow-hidden">
                 <Image
-                  src={`https://picsum.photos/seed/${s.image}/800/500`}
+                  src={s.image}
                   alt={t(s.key as Parameters<typeof t>[0])}
                   fill
                   className="object-cover"

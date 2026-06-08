@@ -5,12 +5,12 @@ import { useTranslations, useLocale } from 'next-intl';
 import { motion } from 'framer-motion';
 
 const images = [
-  { seed: 'bathroom1', label: 'Salle de bain', width: 600, height: 700 },
-  { seed: 'bathroom2', label: 'Douche italienne', width: 600, height: 500 },
-  { seed: 'tiles3', label: 'Carrelage mural', width: 600, height: 600 },
-  { seed: 'tiles4', label: 'Sol en pierre', width: 600, height: 800 },
-  { seed: 'showroom1', label: 'Notre showroom', width: 600, height: 500 },
-  { seed: 'bathroom3', label: 'Baignoire îlot', width: 600, height: 650 },
+  { url: 'https://loremflickr.com/600/700/bathroom,luxury/all?lock=30', label: 'Salle de bain' },
+  { url: 'https://loremflickr.com/600/500/shower,modern/all?lock=31', label: 'Douche italienne' },
+  { url: 'https://loremflickr.com/600/600/tile,wall,ceramic/all?lock=32', label: 'Carrelage mural' },
+  { url: 'https://loremflickr.com/600/800/floor,stone,natural/all?lock=33', label: 'Sol en pierre' },
+  { url: 'https://loremflickr.com/600/500/interior,showroom,design/all?lock=34', label: 'Notre showroom' },
+  { url: 'https://loremflickr.com/600/650/bathtub,freestanding/all?lock=35', label: 'Baignoire îlot' },
 ];
 
 export default function InspirationSection() {
@@ -25,7 +25,7 @@ export default function InspirationSection() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-4xl text-balnea-dark"
+            className="text-4xl font-light text-balnea-dark tracking-tight"
             style={{ fontFamily: 'var(--font-display)' }}
           >
             {t('title')}
@@ -38,16 +38,16 @@ export default function InspirationSection() {
         <div className="columns-1 md:columns-2 lg:columns-3 gap-4">
           {images.map((img, i) => (
             <motion.div
-              key={img.seed}
+              key={img.url}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.07 }}
               className="relative overflow-hidden rounded-sm group mb-4 break-inside-avoid"
             >
-              <div className="relative w-full" style={{ paddingBottom: `${(img.height / img.width) * 100}%` }}>
+              <div className="relative w-full aspect-[4/5]">
                 <Image
-                  src={`https://picsum.photos/seed/${img.seed}/${img.width}/${img.height}`}
+                  src={img.url}
                   alt={img.label}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"

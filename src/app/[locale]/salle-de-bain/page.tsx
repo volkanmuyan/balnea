@@ -3,21 +3,21 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 
 const categories = [
-  { key: 'meubles', title: 'Meubles Vasque', desc: 'Collections tendance & intemporelles', seed: 'vanity1', href: '#' },
-  { key: 'douches', title: 'Douches', desc: 'Douches à l\'italienne & cabines de douche', seed: 'shower1', href: '#' },
-  { key: 'baignoires', title: 'Baignoires', desc: 'Baignoires îlot & encastrées', seed: 'bathtub1', href: '#' },
-  { key: 'robinetterie', title: 'Robinetterie', desc: 'Robinets design & accessoires', seed: 'faucet1', href: '#' },
+  { key: 'meubles', title: 'Meubles Vasque', desc: 'Collections tendance & intemporelles', img: 'https://loremflickr.com/800/800/bathroom,vanity,sink/all?lock=60', href: '#' },
+  { key: 'douches', title: 'Douches', desc: "Douches à l'italienne & cabines de douche", img: 'https://loremflickr.com/800/800/shower,bathroom,modern/all?lock=61', href: '#' },
+  { key: 'baignoires', title: 'Baignoires', desc: 'Baignoires îlot & encastrées', img: 'https://loremflickr.com/800/800/bathtub,freestanding,bathroom/all?lock=62', href: '#' },
+  { key: 'robinetterie', title: 'Robinetterie', desc: 'Robinets design & accessoires', img: 'https://loremflickr.com/800/800/faucet,tap,bathroom/all?lock=63', href: '#' },
 ];
 
 const brands = ['VILLEROY & BOCH', 'HANSGROHE', 'DURAVIT', 'RIHO', 'GROHE'];
 
 const inspirationImages = [
-  { seed: 'bath-ins1', label: 'Salle de bain moderne' },
-  { seed: 'bath-ins2', label: 'Douche à l\'italienne' },
-  { seed: 'bath-ins3', label: 'Baignoire îlot' },
-  { seed: 'bath-ins4', label: 'Meuble vasque bois' },
-  { seed: 'bath-ins5', label: 'Robinetterie dorée' },
-  { seed: 'bath-ins6', label: 'Salle de bain minimaliste' },
+  { img: 'https://loremflickr.com/600/500/bathroom,modern,luxury/all?lock=70', label: 'Salle de bain moderne' },
+  { img: 'https://loremflickr.com/600/500/shower,design,glass/all?lock=71', label: "Douche à l'italienne" },
+  { img: 'https://loremflickr.com/600/500/bathtub,white,luxury/all?lock=72', label: 'Baignoire îlot' },
+  { img: 'https://loremflickr.com/600/500/bathroom,wood,natural/all?lock=73', label: 'Meuble vasque bois' },
+  { img: 'https://loremflickr.com/600/500/faucet,gold,bathroom/all?lock=74', label: 'Robinetterie dorée' },
+  { img: 'https://loremflickr.com/600/500/bathroom,minimal,white/all?lock=75', label: 'Salle de bain minimaliste' },
 ];
 
 export default async function SalleDeBainPage({
@@ -31,16 +31,19 @@ export default async function SalleDeBainPage({
   return (
     <>
       {/* Hero */}
-      <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
+      <div className="relative h-72 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://picsum.photos/seed/bathroomhero/1920/400"
+          src="https://loremflickr.com/1920/400/bathroom,luxury,modern/all?lock=80"
           alt="Salle de bain"
           fill
           className="object-cover opacity-40"
         />
-        <h1 className="relative z-10 text-4xl md:text-5xl text-white text-center" style={{ fontFamily: 'var(--font-display)' }}>
-          {t('bathroom_title')}
-        </h1>
+        <div className="relative z-10 text-center">
+          <p className="text-balnea-blue text-xs font-semibold tracking-widest uppercase mb-3">Collection</p>
+          <h1 className="text-4xl md:text-5xl text-white font-light tracking-tight" style={{ fontFamily: 'var(--font-display)' }}>
+            {t('bathroom_title')}
+          </h1>
+        </div>
       </div>
 
       {/* Category cards */}
@@ -50,14 +53,14 @@ export default async function SalleDeBainPage({
             <Link key={cat.key} href={cat.href} className="group relative rounded-sm overflow-hidden block">
               <div className="relative aspect-square">
                 <Image
-                  src={`https://picsum.photos/seed/${cat.seed}/800/800`}
+                  src={cat.img}
                   alt={cat.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-balnea-dark/80 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6">
-                  <h3 className="text-2xl font-bold text-white" style={{ fontFamily: 'var(--font-display)' }}>
+                  <h3 className="text-2xl font-light text-white tracking-tight" style={{ fontFamily: 'var(--font-display)' }}>
                     {cat.title}
                   </h3>
                   <p className="text-white/70 text-sm mt-1">{cat.desc}</p>
@@ -70,7 +73,7 @@ export default async function SalleDeBainPage({
 
       {/* Brands row */}
       <div className="bg-balnea-light py-16 px-6">
-        <h2 className="text-2xl text-balnea-dark text-center mb-10" style={{ fontFamily: 'var(--font-display)' }}>
+        <h2 className="text-2xl font-light text-balnea-dark text-center mb-10 tracking-tight" style={{ fontFamily: 'var(--font-display)' }}>
           Nos marques
         </h2>
         <div className="flex flex-wrap gap-4 justify-center max-w-4xl mx-auto">
@@ -88,15 +91,15 @@ export default async function SalleDeBainPage({
       {/* Inspiration gallery */}
       <div className="bg-white py-16 px-6">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl text-balnea-dark text-center mb-10" style={{ fontFamily: 'var(--font-display)' }}>
+          <h2 className="text-3xl font-light text-balnea-dark text-center mb-10 tracking-tight" style={{ fontFamily: 'var(--font-display)' }}>
             Inspirations
           </h2>
           <div className="columns-1 md:columns-2 lg:columns-3 gap-4">
             {inspirationImages.map((img, i) => (
-              <div key={img.seed} className="relative overflow-hidden rounded-sm group mb-4 break-inside-avoid">
+              <div key={img.img} className="relative overflow-hidden rounded-sm group mb-4 break-inside-avoid">
                 <div className="relative" style={{ paddingBottom: `${60 + (i % 3) * 15}%` }}>
                   <Image
-                    src={`https://picsum.photos/seed/${img.seed}/600/500`}
+                    src={img.img}
                     alt={img.label}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -113,7 +116,7 @@ export default async function SalleDeBainPage({
 
       {/* CTA */}
       <div className="bg-balnea-darker py-16 px-6 text-center">
-        <p className="text-white text-xl mb-6" style={{ fontFamily: 'var(--font-display)' }}>
+        <p className="text-white text-2xl font-light mb-6 tracking-tight" style={{ fontFamily: 'var(--font-display)' }}>
           Créez la salle de bain de vos rêves
         </p>
         <Link

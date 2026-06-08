@@ -23,7 +23,7 @@ export default function CategoryShowcase() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image
-            src="https://picsum.photos/seed/tiles2024/800/600"
+            src="https://loremflickr.com/800/600/tile,ceramic,floor/all?lock=20"
             alt="Carrelage"
             fill
             className="object-cover"
@@ -73,7 +73,7 @@ export default function CategoryShowcase() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image
-            src="https://picsum.photos/seed/bathroom2024/800/600"
+            src="https://loremflickr.com/800/600/bathroom,shower,modern/all?lock=21"
             alt="Salle de bain"
             fill
             className="object-cover"

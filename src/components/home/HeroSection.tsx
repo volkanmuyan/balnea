@@ -12,7 +12,7 @@ export default function HeroSection() {
   return (
     <section className="min-h-screen relative flex items-center justify-center overflow-hidden">
       <Image
-        src="https://picsum.photos/seed/luxurybathroom/1920/1080"
+        src="https://loremflickr.com/1920/1080/bathroom,luxury,interior/all?lock=10"
         alt="Luxury bathroom"
         fill
         className="object-cover"

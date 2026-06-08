@@ -3,15 +3,15 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 
 const projects = [
-  { id: 1, seed: 'project1', title: 'Salle de bain moderne — Uccle', type: 'Salle de bain', year: '2024' },
-  { id: 2, seed: 'project2', title: 'Carrelage grand format — Watermael', type: 'Carrelage', year: '2024' },
-  { id: 3, seed: 'project3', title: 'Douche italienne — Woluwe', type: 'Salle de bain', year: '2024' },
-  { id: 4, seed: 'project4', title: 'Sol en pierre — Ixelles', type: 'Carrelage', year: '2023' },
-  { id: 5, seed: 'project5', title: 'Baignoire îlot — Auderghem', type: 'Salle de bain', year: '2023' },
-  { id: 6, seed: 'project6', title: 'Terrasse extérieure — Forest', type: 'Extérieur', year: '2023' },
-  { id: 7, seed: 'project7', title: 'Salle de bain parentale — Schaerbeek', type: 'Salle de bain', year: '2023' },
-  { id: 8, seed: 'project8', title: 'Cuisine carrelée — Etterbeek', type: 'Carrelage', year: '2022' },
-  { id: 9, seed: 'project9', title: 'Douche & carrelage — Jette', type: 'Salle de bain', year: '2022' },
+  { id: 1, img: 'https://loremflickr.com/600/500/bathroom,modern,luxury/all?lock=110', title: 'Salle de bain moderne — Uccle', type: 'Salle de bain', year: '2024' },
+  { id: 2, img: 'https://loremflickr.com/600/500/tile,large,floor/all?lock=111', title: 'Carrelage grand format — Watermael', type: 'Carrelage', year: '2024' },
+  { id: 3, img: 'https://loremflickr.com/600/500/shower,glass,modern/all?lock=112', title: 'Douche italienne — Woluwe', type: 'Salle de bain', year: '2024' },
+  { id: 4, img: 'https://loremflickr.com/600/500/stone,floor,natural/all?lock=113', title: 'Sol en pierre — Ixelles', type: 'Carrelage', year: '2023' },
+  { id: 5, img: 'https://loremflickr.com/600/500/bathtub,freestanding,white/all?lock=114', title: 'Baignoire îlot — Auderghem', type: 'Salle de bain', year: '2023' },
+  { id: 6, img: 'https://loremflickr.com/600/500/terrace,outdoor,tile/all?lock=115', title: 'Terrasse extérieure — Forest', type: 'Extérieur', year: '2023' },
+  { id: 7, img: 'https://loremflickr.com/600/500/bathroom,master,design/all?lock=116', title: 'Salle de bain parentale — Schaerbeek', type: 'Salle de bain', year: '2023' },
+  { id: 8, img: 'https://loremflickr.com/600/500/kitchen,tile,ceramic/all?lock=117', title: 'Cuisine carrelée — Etterbeek', type: 'Carrelage', year: '2022' },
+  { id: 9, img: 'https://loremflickr.com/600/500/shower,tile,bathroom/all?lock=118', title: 'Douche & carrelage — Jette', type: 'Salle de bain', year: '2022' },
 ];
 
 export default async function RealisationsPage({
@@ -26,7 +26,7 @@ export default async function RealisationsPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://picsum.photos/seed/realizationshero/1920/400"
+          src="https://loremflickr.com/1920/400/bathroom,renovation,luxury/all?lock=109"
           alt="Réalisations"
           fill
           className="object-cover opacity-40"
@@ -42,7 +42,7 @@ export default async function RealisationsPage({
             <div key={p.id} className="group relative overflow-hidden rounded-sm mb-6 break-inside-avoid cursor-pointer">
               <div className="relative" style={{ paddingBottom: `${65 + (p.id % 3) * 15}%` }}>
                 <Image
-                  src={`https://picsum.photos/seed/${p.seed}/600/500`}
+                  src={p.img}
                   alt={p.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
