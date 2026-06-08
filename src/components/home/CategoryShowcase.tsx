@@ -23,7 +23,7 @@ export default function CategoryShowcase() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image
-            src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=85"
+            src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800&q=85"
             alt="Carrelage"
             fill
             className="object-cover"
@@ -73,7 +73,7 @@ export default function CategoryShowcase() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
         >
           <Image
-            src="https://images.unsplash.com/photo-1584622650831-4d2b45bffdaa?auto=format&fit=crop&w=800&q=85"
+            src="https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=800&q=85"
             alt="Salle de bain"
             fill
             className="object-cover"

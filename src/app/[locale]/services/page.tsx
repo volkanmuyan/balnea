@@ -8,28 +8,28 @@ const serviceDetails = [
     icon: Bath,
     key: 'bathroom_full',
     desc: 'bathroom_desc',
-    image: 'https://loremflickr.com/800/500/bathroom,renovation,design/all?lock=100',
+    image: 'https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
     points: ['Conception 3D gratuite', 'Devis détaillé', 'Coordination des travaux', 'Garantie 5 ans'],
   },
   {
     icon: Grid2X2,
     key: 'tiles',
     desc: 'tiles_desc',
-    image: 'https://loremflickr.com/800/500/tile,floor,installation/all?lock=101',
+    image: 'https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
     points: ['+500 références en stock', 'Pose par artisans certifiés', 'Joints & finitions inclus', 'Livraison possible'],
   },
   {
     icon: Wrench,
     key: 'installation',
     desc: 'installation_desc',
-    image: 'https://loremflickr.com/800/500/construction,worker,interior/all?lock=102',
+    image: 'https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
     points: ['Équipe certifiée RGE', 'Respect des délais', 'Nettoyage fin de chantier', 'SAV inclus 2 ans'],
   },
   {
     icon: Palette,
     key: 'design',
     desc: 'design_desc',
-    image: 'https://loremflickr.com/800/500/interior,design,architect/all?lock=103',
+    image: 'https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
     points: ['Consultation gratuite', 'Moodboard personnalisé', 'Sélection matériaux', 'Suivi de projet'],
   },
 ];
@@ -46,7 +46,7 @@ export default async function ServicesPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=1920&q=85"
+          src="https://images.pexels.com/photos/1910472/pexels-photo-1910472.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85"
           alt="Services"
           fill
           className="object-cover opacity-40"

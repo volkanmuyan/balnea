@@ -4,12 +4,12 @@ import { getTranslations } from 'next-intl/server';
 import { MapPin, Clock } from 'lucide-react';
 
 const gallery = [
-  'https://loremflickr.com/800/500/interior,showroom,design/all?lock=90',
-  'https://loremflickr.com/800/500/tile,display,showroom/all?lock=91',
-  'https://loremflickr.com/800/500/bathroom,display,luxury/all?lock=92',
-  'https://loremflickr.com/800/500/interior,modern,shop/all?lock=93',
-  'https://loremflickr.com/800/500/ceramic,tile,display/all?lock=94',
-  'https://loremflickr.com/800/500/bathroom,furniture,showroom/all?lock=95',
+  'https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
+  'https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
+  'https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
+  'https://images.pexels.com/photos/2507016/pexels-photo-2507016.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
+  'https://images.pexels.com/photos/4846097/pexels-photo-4846097.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
+  'https://images.pexels.com/photos/6585439/pexels-photo-6585439.jpeg?auto=compress&cs=tinysrgb&w=800&q=85',
 ];
 
 export default async function ShowroomPage({
@@ -26,7 +26,7 @@ export default async function ShowroomPage({
       {/* Hero */}
       <div className="relative h-[50vh] flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1920&q=85"
+          src="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85"
           alt="Showroom"
           fill
           className="object-cover opacity-50"

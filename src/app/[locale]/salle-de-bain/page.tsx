@@ -3,21 +3,21 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 
 const categories = [
-  { key: 'meubles', title: 'Meubles Vasque', desc: 'Collections tendance & intemporelles', img: 'https://loremflickr.com/800/800/bathroom,vanity,sink/all?lock=60', href: '#' },
-  { key: 'douches', title: 'Douches', desc: "Douches à l'italienne & cabines de douche", img: 'https://loremflickr.com/800/800/shower,bathroom,modern/all?lock=61', href: '#' },
-  { key: 'baignoires', title: 'Baignoires', desc: 'Baignoires îlot & encastrées', img: 'https://loremflickr.com/800/800/bathtub,freestanding,bathroom/all?lock=62', href: '#' },
-  { key: 'robinetterie', title: 'Robinetterie', desc: 'Robinets design & accessoires', img: 'https://loremflickr.com/800/800/faucet,tap,bathroom/all?lock=63', href: '#' },
+  { key: 'meubles', title: 'Meubles Vasque', desc: 'Collections tendance & intemporelles', img: 'https://images.pexels.com/photos/1457841/pexels-photo-1457841.jpeg?auto=compress&cs=tinysrgb&w=800&q=85', href: '#' },
+  { key: 'douches', title: 'Douches', desc: "Douches à l'italienne & cabines de douche", img: 'https://images.pexels.com/photos/6585439/pexels-photo-6585439.jpeg?auto=compress&cs=tinysrgb&w=800&q=85', href: '#' },
+  { key: 'baignoires', title: 'Baignoires', desc: 'Baignoires îlot & encastrées', img: 'https://images.pexels.com/photos/2507016/pexels-photo-2507016.jpeg?auto=compress&cs=tinysrgb&w=800&q=85', href: '#' },
+  { key: 'robinetterie', title: 'Robinetterie', desc: 'Robinets design & accessoires', img: 'https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=800&q=85', href: '#' },
 ];
 
 const brands = ['VILLEROY & BOCH', 'HANSGROHE', 'DURAVIT', 'RIHO', 'GROHE'];
 
 const inspirationImages = [
-  { img: 'https://loremflickr.com/600/500/bathroom,modern,luxury/all?lock=70', label: 'Salle de bain moderne' },
-  { img: 'https://loremflickr.com/600/500/shower,design,glass/all?lock=71', label: "Douche à l'italienne" },
-  { img: 'https://loremflickr.com/600/500/bathtub,white,luxury/all?lock=72', label: 'Baignoire îlot' },
-  { img: 'https://loremflickr.com/600/500/bathroom,wood,natural/all?lock=73', label: 'Meuble vasque bois' },
-  { img: 'https://loremflickr.com/600/500/faucet,gold,bathroom/all?lock=74', label: 'Robinetterie dorée' },
-  { img: 'https://loremflickr.com/600/500/bathroom,minimal,white/all?lock=75', label: 'Salle de bain minimaliste' },
+  { img: 'https://images.pexels.com/photos/1910472/pexels-photo-1910472.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Salle de bain moderne' },
+  { img: 'https://images.pexels.com/photos/6585439/pexels-photo-6585439.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: "Douche à l'italienne" },
+  { img: 'https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Baignoire îlot' },
+  { img: 'https://images.pexels.com/photos/4846097/pexels-photo-4846097.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Meuble vasque bois' },
+  { img: 'https://images.pexels.com/photos/3765124/pexels-photo-3765124.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Robinetterie dorée' },
+  { img: 'https://images.pexels.com/photos/2507016/pexels-photo-2507016.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Salle de bain minimaliste' },
 ];
 
 export default async function SalleDeBainPage({
@@ -33,7 +33,7 @@ export default async function SalleDeBainPage({
       {/* Hero */}
       <div className="relative h-72 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?auto=format&fit=crop&w=1920&q=85"
+          src="https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85"
           alt="Salle de bain"
           fill
           className="object-cover opacity-40"

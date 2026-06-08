@@ -17,7 +17,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-balnea-white pt-32 pb-24 px-6">
+    <div className="min-h-screen bg-balnea-white pt-40 pb-24 px-6">
       <div className="max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl text-balnea-dark mb-16 text-center" style={{ fontFamily: 'var(--font-display)' }}>
           {t('title')}

@@ -5,12 +5,12 @@ import { useTranslations, useLocale } from 'next-intl';
 import { motion } from 'framer-motion';
 
 const images = [
-  { url: 'https://loremflickr.com/600/700/bathroom,luxury/all?lock=30', label: 'Salle de bain' },
-  { url: 'https://loremflickr.com/600/500/shower,modern/all?lock=31', label: 'Douche italienne' },
-  { url: 'https://loremflickr.com/600/600/tile,wall,ceramic/all?lock=32', label: 'Carrelage mural' },
-  { url: 'https://loremflickr.com/600/800/floor,stone,natural/all?lock=33', label: 'Sol en pierre' },
-  { url: 'https://loremflickr.com/600/500/interior,showroom,design/all?lock=34', label: 'Notre showroom' },
-  { url: 'https://loremflickr.com/600/650/bathtub,freestanding/all?lock=35', label: 'Baignoire îlot' },
+  { url: 'https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Salle de bain' },
+  { url: 'https://images.pexels.com/photos/3765124/pexels-photo-3765124.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Douche italienne' },
+  { url: 'https://images.pexels.com/photos/6585439/pexels-photo-6585439.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Carrelage mural' },
+  { url: 'https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Sol en pierre' },
+  { url: 'https://images.pexels.com/photos/4846097/pexels-photo-4846097.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Notre showroom' },
+  { url: 'https://images.pexels.com/photos/2507016/pexels-photo-2507016.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', label: 'Baignoire îlot' },
 ];
 
 export default function InspirationSection() {

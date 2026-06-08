@@ -3,15 +3,15 @@ import Link from 'next/link';
 import { getTranslations } from 'next-intl/server';
 
 const projects = [
-  { id: 1, img: 'https://loremflickr.com/600/500/bathroom,modern,luxury/all?lock=110', title: 'Salle de bain moderne — Uccle', type: 'Salle de bain', year: '2024' },
-  { id: 2, img: 'https://loremflickr.com/600/500/tile,large,floor/all?lock=111', title: 'Carrelage grand format — Watermael', type: 'Carrelage', year: '2024' },
-  { id: 3, img: 'https://loremflickr.com/600/500/shower,glass,modern/all?lock=112', title: 'Douche italienne — Woluwe', type: 'Salle de bain', year: '2024' },
-  { id: 4, img: 'https://loremflickr.com/600/500/stone,floor,natural/all?lock=113', title: 'Sol en pierre — Ixelles', type: 'Carrelage', year: '2023' },
-  { id: 5, img: 'https://loremflickr.com/600/500/bathtub,freestanding,white/all?lock=114', title: 'Baignoire îlot — Auderghem', type: 'Salle de bain', year: '2023' },
-  { id: 6, img: 'https://loremflickr.com/600/500/terrace,outdoor,tile/all?lock=115', title: 'Terrasse extérieure — Forest', type: 'Extérieur', year: '2023' },
-  { id: 7, img: 'https://loremflickr.com/600/500/bathroom,master,design/all?lock=116', title: 'Salle de bain parentale — Schaerbeek', type: 'Salle de bain', year: '2023' },
-  { id: 8, img: 'https://loremflickr.com/600/500/kitchen,tile,ceramic/all?lock=117', title: 'Cuisine carrelée — Etterbeek', type: 'Carrelage', year: '2022' },
-  { id: 9, img: 'https://loremflickr.com/600/500/shower,tile,bathroom/all?lock=118', title: 'Douche & carrelage — Jette', type: 'Salle de bain', year: '2022' },
+  { id: 1, img: 'https://images.pexels.com/photos/1910472/pexels-photo-1910472.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Salle de bain moderne — Uccle', type: 'Salle de bain', year: '2024' },
+  { id: 2, img: 'https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Carrelage grand format — Watermael', type: 'Carrelage', year: '2024' },
+  { id: 3, img: 'https://images.pexels.com/photos/6585439/pexels-photo-6585439.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Douche italienne — Woluwe', type: 'Salle de bain', year: '2024' },
+  { id: 4, img: 'https://images.pexels.com/photos/3765124/pexels-photo-3765124.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Sol en pierre — Ixelles', type: 'Carrelage', year: '2023' },
+  { id: 5, img: 'https://images.pexels.com/photos/3049121/pexels-photo-3049121.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Baignoire îlot — Auderghem', type: 'Salle de bain', year: '2023' },
+  { id: 6, img: 'https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Terrasse extérieure — Forest', type: 'Extérieur', year: '2023' },
+  { id: 7, img: 'https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Salle de bain parentale — Schaerbeek', type: 'Salle de bain', year: '2023' },
+  { id: 8, img: 'https://images.pexels.com/photos/4846097/pexels-photo-4846097.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Cuisine carrelée — Etterbeek', type: 'Carrelage', year: '2022' },
+  { id: 9, img: 'https://images.pexels.com/photos/2507016/pexels-photo-2507016.jpeg?auto=compress&cs=tinysrgb&w=600&q=85', title: 'Douche & carrelage — Jette', type: 'Salle de bain', year: '2022' },
 ];
 
 export default async function RealisationsPage({
@@ -26,7 +26,7 @@ export default async function RealisationsPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1920&q=85"
+          src="https://images.pexels.com/photos/6969831/pexels-photo-6969831.jpeg?auto=compress&cs=tinysrgb&w=1920&q=85"
           alt="Réalisations"
           fill
           className="object-cover opacity-40"

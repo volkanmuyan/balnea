@@ -33,7 +33,7 @@ export default async function Footer({ locale }: FooterProps) {
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         {/* Column 1 */}
         <div>
-          <Image src="/logobalnea.png" alt="Balnea" width={160} height={48} className="object-contain h-12 w-auto mb-4" />
+          <Image src="/logotrans.png" alt="Balnea" width={160} height={48} className="object-contain h-12 w-auto mb-4" />
           <p className="italic text-white/50 text-sm mb-3">L&apos;art du bain &amp; carrelage</p>
           <p className="text-white/60 text-sm leading-relaxed mb-6">{t('about')}</p>
           <div className="flex gap-3">

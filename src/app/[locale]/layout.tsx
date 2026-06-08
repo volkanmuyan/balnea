@@ -2,6 +2,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
+import TopBar from '@/components/layout/TopBar';
 
 export default async function LocaleLayout({
   children,
@@ -17,6 +18,7 @@ export default async function LocaleLayout({
     <html lang={locale}>
       <body className="font-body bg-balnea-white">
         <NextIntlClientProvider messages={messages}>
+          <TopBar />
           <Navbar />
           <main>{children}</main>
           <Footer locale={locale} />
