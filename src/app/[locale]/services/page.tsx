@@ -46,7 +46,7 @@ export default async function ServicesPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://loremflickr.com/1920/400/interior,luxury,design/all?lock=99"
+          src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=1920&q=85"
           alt="Services"
           fill
           className="object-cover opacity-40"

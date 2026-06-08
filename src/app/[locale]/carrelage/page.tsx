@@ -26,7 +26,7 @@ export default function CarrelagePage() {
       {/* Hero */}
       <div className="relative h-72 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://loremflickr.com/1920/400/tile,ceramic,floor/all?lock=50"
+          src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1920&q=85"
           alt="Carrelage"
           fill
           className="object-cover opacity-40"

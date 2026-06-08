@@ -26,7 +26,7 @@ export default async function ShowroomPage({
       {/* Hero */}
       <div className="relative h-[50vh] flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://loremflickr.com/1920/600/interior,showroom,design/all?lock=89"
+          src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1920&q=85"
           alt="Showroom"
           fill
           className="object-cover opacity-50"

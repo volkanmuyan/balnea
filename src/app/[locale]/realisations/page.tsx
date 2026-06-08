@@ -26,7 +26,7 @@ export default async function RealisationsPage({
     <>
       <div className="relative h-64 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://loremflickr.com/1920/400/bathroom,renovation,luxury/all?lock=109"
+          src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1920&q=85"
           alt="Réalisations"
           fill
           className="object-cover opacity-40"

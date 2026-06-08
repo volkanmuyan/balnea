@@ -33,7 +33,7 @@ export default async function SalleDeBainPage({
       {/* Hero */}
       <div className="relative h-72 flex items-center justify-center bg-balnea-dark overflow-hidden">
         <Image
-          src="https://loremflickr.com/1920/400/bathroom,luxury,modern/all?lock=80"
+          src="https://images.unsplash.com/photo-1600607687644-aac4c3eac7f4?auto=format&fit=crop&w=1920&q=85"
           alt="Salle de bain"
           fill
           className="object-cover opacity-40"
